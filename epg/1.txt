@@ -1,5 +1,8 @@
 EPG = YES
 
+спавмрт
+{01-12-2026 21:00 01-12-2026 22:00}
+
 {NaN-NaN-NaN NaN:NaN NaN-NaN-NaN NaN:NaN}
 
 {NaN-NaN-NaN NaN:NaN NaN-NaN-NaN NaN:NaN}
