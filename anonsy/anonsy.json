@@ -1,5 +1,18 @@
 [
   {
+    "program": "",
+    "start": "",
+    "end": "",
+    "image": "01-12-2026-8g3zJUVCce.png",
+    "channels": [
+      {
+        "id": "1",
+        "channel": "Football Live 1",
+        "note": ""
+      }
+    ]
+  },
+  {
     "program": "Чемпіонат Світу\nАвстрія - Йорданія",
     "start": "2026-06-17T01:00",
     "end": "2026-06-17T03:00",
